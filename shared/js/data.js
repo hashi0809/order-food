@@ -6,7 +6,7 @@ var MON_AN = [
   { id: 5, ten: "Cơm tấm sườn bì chả", gia: 52000, hinh: "🍚" },
   { id: 6, ten: "Mì Ý sốt bò bằm", gia: 65000, hinh: "🍝" },
   { id: 7, ten: "Gà rán giòn cay", gia: 59000, hinh: "🍟" },
-  { id: 8, ten: "Trà đào cam sả", gia: 35000, hinh: "🧋" },
+  { id: 8, ten: "Trà đào cam sả", gia: 35000, hinh: "🍹" },
   { id: 9, ten: "Chè khúc bạch", gia: 32000, hinh: "🍮" },
 ];
 function timMon(id) {
