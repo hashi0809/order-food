@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Đặt món — ĂnNgon</title>
+<link rel="stylesheet" href="../../shared/css/common.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <a class="logo" href="../home/index.html">🍔 ĂnNgon</a>
+  <nav class="menu">
+    <a href="../home/index.html">Trang chủ</a>
+    <a class="gio-link" href="../cart/index.html">Giỏ hàng (<span id="so-gio">0</span>)</a>
+  </nav>
+</header>
+<main class="container">
+  <div class="khung-form" id="khung-form">
+    <h1 class="tieu-de">Thông tin đặt món</h1>
+    <div class="tom-tat" id="tom-tat"></div>
+    <form id="form-dat-mon">
+      <label for="ho-ten">Họ tên</label>
+      <input id="ho-ten" placeholder="Nguyễn Văn A">
+      <div class="loi" id="loi-ten"></div>
+      <label for="dien-thoai">Số điện thoại</label>
+      <input id="dien-thoai" placeholder="0901234567">
+      <div class="loi" id="loi-dien-thoai"></div>
+      <label for="dia-chi">Địa chỉ giao hàng</label>
+      <input id="dia-chi" placeholder="Số nhà, đường, phường, quận">
+      <div class="loi" id="loi-dia-chi"></div>
+      <button class="btn" id="nut-xac-nhan" type="submit">Xác nhận đặt món</button>
+    </form>
+  </div>
+</main>
+<script src="../../shared/js/data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

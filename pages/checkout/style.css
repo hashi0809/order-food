@@ -1,0 +1,35 @@
+.khung-form {
+  background: white;
+  border-radius: 10px;
+  padding: 30px;
+  max-width: 640px;
+  margin: auto;
+}
+.tom-tat {
+  background: #ffedd5;
+  border-radius: 10px;
+  padding: 16px;
+  line-height: 1.7;
+}
+.khung-form input {
+  width: 100%;
+  margin-top: 6px;
+}
+#nut-xac-nhan {
+  width: 100%;
+  margin-top: 20px;
+  padding: 15px;
+}
+.thanh-cong {
+  text-align: center;
+  padding: 30px 0;
+  line-height: 1.7;
+}
+.thanh-cong .hinh {
+  font-size: 64px;
+}
+@media (max-width: 560px) {
+  .khung-form {
+    padding: 20px 16px;
+  }
+}

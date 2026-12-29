@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ĂnNgon — Order thức ăn</title>
+    <link rel="stylesheet" href="../../shared/css/common.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a class="logo" href="../home/index.html">🍔 ĂnNgon</a>
+      <nav class="menu">
+        <a href="../home/index.html">Trang chủ</a>
+        <a class="gio-link" href="../cart/index.html"
+          >Giỏ hàng (<span id="so-gio">0</span>)</a
+        >
+      </nav>
+    </header>
+    <div id="thong-bao" class="thong-bao"></div>
+    <main class="container">
+      <div class="hero">
+        <h1>Đói bụng? Đặt món ngay!</h1>
+        <p>Món ngon mỗi ngày, giao nhanh tận nơi.</p>
+      </div>
+      <div class="carousel">
+        <button class="nut-slide" id="nut-truoc">‹</button>
+        <div class="slide-hinh" id="slide-hinh"></div>
+        <div class="slide-ten" id="slide-ten"></div>
+        <div class="slide-gia" id="slide-gia"></div>
+        <button class="btn" id="nut-dat-slide">Đặt món này</button>
+        <button class="nut-slide" id="nut-sau">›</button>
+      </div>
+      <h2 class="tieu-de">Thực đơn</h2>
+      <div class="luoi-mon" id="luoi-mon"></div>
+    </main>
+    <script src="../../shared/js/data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

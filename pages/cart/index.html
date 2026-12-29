@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Giỏ hàng — ĂnNgon</title>
+    <link rel="stylesheet" href="../../shared/css/common.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a class="logo" href="../home/index.html">🍔 ĂnNgon</a>
+      <nav class="menu">
+        <a href="../home/index.html">Trang chủ</a>
+        <a class="gio-link" href="../cart/index.html"
+          >Giỏ hàng (<span id="so-gio">0</span>)</a
+        >
+      </nav>
+    </header>
+    <main class="container">
+      <h1 class="tieu-de">Giỏ hàng của bạn</h1>
+      <div id="danh-sach-gio"></div>
+      <div class="tong-tien" id="tong-tien"></div>
+      <div class="hang-nut">
+        <a class="btn btn-phu" href="../home/index.html">← Chọn thêm món</a>
+        <a class="btn" href="../checkout/index.html">Đặt hàng →</a>
+      </div>
+    </main>
+    <script src="../../shared/js/data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

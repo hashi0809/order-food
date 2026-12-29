@@ -1,0 +1,141 @@
+.hero {
+  text-align: center;
+  padding: 24px 0;
+}
+.hero h1 {
+  font-size: 40px;
+  color: #ea580c;
+}
+.hero p {
+  margin-top: 10px;
+  font-size: 18px;
+  color: #666;
+}
+.carousel {
+  position: relative;
+  background: #ffedd5;
+  border-radius: 10px;
+  padding: 40px 70px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+.slide-hinh {
+  font-size: 80px;
+}
+.slide-ten {
+  font-size: 32px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+.slide-gia {
+  font-size: 20px;
+  color: #ea580c;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+.nut-slide {
+  position: absolute;
+  top: 50%;
+  margin-top: -23px;
+  width: 46px;
+  height: 46px;
+  border: none;
+  border-radius: 50%;
+  background: #ea580c;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+#nut-truoc {
+  left: 16px;
+}
+#nut-sau {
+  right: 16px;
+}
+.cham {
+  width: 11px;
+  height: 11px;
+  border: none;
+  border-radius: 50%;
+  background: #ccc;
+  margin: 18px 4px 0;
+  cursor: pointer;
+}
+.cham.dang-chon {
+  background: #ea580c;
+}
+.thanh-loc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+.thanh-loc input {
+  flex: 1;
+  min-width: 220px;
+}
+.luoi-mon {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.the-mon {
+  background: white;
+  border-radius: 10px;
+  padding: 24px;
+  text-align: center;
+}
+.the-mon .hinh {
+  font-size: 64px;
+}
+.the-mon h3 {
+  margin: 12px 0 8px;
+}
+.the-mon p {
+  color: #666;
+  min-height: 42px;
+}
+.gia {
+  font-size: 20px;
+  font-weight: bold;
+  color: #ea580c;
+  margin: 12px 0;
+}
+@media (max-width: 850px) {
+  .luoi-mon {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 560px) {
+  .luoi-mon {
+    grid-template-columns: 1fr;
+  }
+  .thanh-loc input,
+  .thanh-loc select {
+    width: 100%;
+    min-width: 0;
+  }
+  .carousel {
+    padding: 28px 48px;
+  }
+  .slide-hinh {
+    font-size: 64px;
+  }
+  .slide-ten {
+    font-size: 26px;
+  }
+  .nut-slide {
+    width: 40px;
+    height: 40px;
+    margin-top: -20px;
+  }
+  #nut-truoc {
+    left: 8px;
+  }
+  #nut-sau {
+    right: 8px;
+  }
+  .hero h1 {
+    font-size: 30px;
+  }
+}
